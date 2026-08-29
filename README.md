@@ -10,7 +10,12 @@
 - **Зручний інтерфейс:** Лаконічне вікно з фіксованим розміром.
 
 ### Зображення версій
-<p align="center"><img src="https://github.com/user-attachments/assets/d2d8fc78-764f-48ca-b034-08503e726e10" width="" alt=""></p>  
+#### Світле вікно
+<p align="center"><img alt="lightmode" src="https://github.com/user-attachments/assets/d2d8fc78-764f-48ca-b034-08503e726e10" ></p> 
+
+#### Темне вікно
+<p align="center"><img alt="darkmode" src="https://github.com/user-attachments/assets/51fc92f3-98e8-4a68-82e5-08fb8e96d45c" /></p> 
+
 
 ### Швидкий старт:
 1. Переконайтеся, що встановлено Python.
