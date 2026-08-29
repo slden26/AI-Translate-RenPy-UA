@@ -10,9 +10,6 @@
 - **Зручний інтерфейс:** Лаконічне вікно з фіксованим розміром.
 
 ### Зображення версій
-<p align="center"><img src="https://github.com/user-attachments/assets/c6a7849c-f08e-43eb-aee7-94eba93ff497" width="" alt=""></p>  
-
-### Зображення версій
 <p align="center"><img src="https://github.com/user-attachments/assets/d2d8fc78-764f-48ca-b034-08503e726e10" width="" alt=""></p>  
 
 ### Швидкий старт:
